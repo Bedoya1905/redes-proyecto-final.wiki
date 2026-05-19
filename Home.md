@@ -194,3 +194,67 @@ Restricción de páginas web.
 Monitoreo de navegación.
 Control de acceso por usuarios.
 
+8. Autenticación Centralizada
+Active Directory
+
+Se configuró un dominio Windows mediante Active Directory para centralizar la administración de usuarios y equipos.
+
+Funcionalidades implementadas
+Creación de usuarios.
+Administración de grupos.
+Control centralizado.
+Aplicación de políticas.
+
+GPOs
+
+Las políticas de grupo (GPO) fueron utilizadas para aplicar configuraciones específicas a usuarios y equipos según su rol.
+
+Ejemplos de políticas aplicadas
+Restricción de acceso al panel de control.
+Configuración automática de proxy.
+Políticas de contraseña.
+Restricciones de ejecución.
+
+LDAP
+
+Como alternativa open source, LDAP permite centralizar autenticación y administración de directorios.
+
+
+
+
+9. Virtualización
+-Hipervisor
+
+Se utilizó un hipervisor para crear las máquinas virtuales necesarias para la infraestructura.
+
+Tipos de Hipervisor
+
+Tipo                        Características
+Tipo 1                      Ejecuta directamente sobre hardware
+Tipo 2                      Ejecuta sobre un sistema operativo anfitrión
+
+Redes Virtuales
+
+Red Interna
+Permite comunicación únicamente entre máquinas virtuales.
+
+Bridged
+Permite que las máquinas virtuales se conecten directamente a la red física.
+
+10. Resultados de Configuración y Verificación
+11.Respuestas a las Preguntas Guía
+
+12. Retos Presentados y Soluciones
+
+Reto                                            Solución Aplicada
+-Problemas de conectividad entre segmentos      -Verificación de rutas y reglas                                           
+                                                de firewall.
+-Errores de resolución DNS                      -Reconfiguración de zonas y 
+                                                registros.
+-Problemas de acceso HTTPS                      -Instalación y validación de 
+                                                certificados.
+-Restricciones incorrectas en GPO               - Ajuste de políticas y 
+                                                permisos
+-Problemas de virtualización                    -Reconfiguración de adaptadores 
+                                                de red.
+
