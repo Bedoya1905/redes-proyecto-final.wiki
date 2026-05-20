@@ -15,3 +15,13 @@ IBM. Introduction to DNS and Network Services. IBM Documentation.
 OpenAI. ChatGPT Documentation and Artificial Intelligence Assistance. [OpenAI](https://openai.com/?utm_source=chatgpt.com)
 Anthropic. Claude AI Documentation. [Anthropic Claude](https://www.anthropic.com/claude?utm_source=chatgpt.com)
 Cloudflare. Learning Center – DNS, HTTPS, Firewalls and Networking. [Cloudflare Learning Center](https://www.cloudflare.com/learning/?utm_source=chatgpt.com)
+
+RFC 1918 – Address Allocation for Private Internets: https://datatracker.ietf.org/doc/html/rfc1918  
+• RFC 1631 – The IP Network Address Translator (NAT): https://datatracker.ietf.org/doc/html/rfc1631   
+• RFC 4301 – Security Architecture for the Internet Protocol: https://datatracker.ietf.org/doc/html/rfc4301  
+• RFC 4251 – The Secure Shell (SSH) Protocol Architecture: https://datatracker.ietf.org/doc/html/rfc4251  
+• RFC 2460 – Internet Protocol, Version 6 (IPv6): https://datatracker.ietf.org/doc/html/rfc2460  
+
+Tanenbaum, A. & Wetherall, D. (2011). Computer Networks (5.ª ed.). Prentice Hall. Caps.  
+• Stallings, W. (2016). Network Security Essentials: Applications and Standards (6.ª ed.). Pearson.  
+• Forouzan, B. (2013). Data Communications and Networking (5.ª ed.). McGraw-Hill.  
