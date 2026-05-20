@@ -25,3 +25,37 @@ RFC 1918 – Address Allocation for Private Internets: https://datatracker.ietf.
 Tanenbaum, A. & Wetherall, D. (2011). Computer Networks (5.ª ed.). Prentice Hall. Caps.  
 • Stallings, W. (2016). Network Security Essentials: Applications and Standards (6.ª ed.). Pearson.  
 • Forouzan, B. (2013). Data Communications and Networking (5.ª ed.). McGraw-Hill.  
+
+ Virtualización y redes virtuales — documentación oficial de VMware Workstation: 
+https://docs.vmware.com/en/VMware-Workstation-Pro/index.html  
+• Virtualización 
+y 
+redes 
+virtuales 
+https://www.virtualbox.org/manual/  
+• Firewalls 
+y 
+control 
+de 
+acceso 
+— documentación 
+perimetral 
+oficial 
+de 
+VirtualBox: 
+— pfSense Documentation: 
+https://docs.netgate.com/pfsense/en/latest/  
+• Servicios de directorio y GPO — Microsoft Active Directory Domain Services: https://shorturl.at/Ty9T1  
+• Servicios 
+de 
+directorio 
+en 
+https://www.openldap.org/doc/admin26/  
+Linux 
+— OpenLDAP Administrator's 
+Guide: 
+• Protocolos de transferencia de archivos — RFC 959 (FTP): https://datatracker.ietf.org/doc/html/rfc959  
+• Protocolo SMB/CIFS — documentación Samba: https://www.samba.org/samba/docs/  
+• Filtrado de contenido web — Squid Proxy Cache: http://www.squid-cache.org/Doc/  
+• Servidor Web y HTTPS — Apache HTTP Server Documentation: https://httpd.apache.org/docs/  
+• Servidor Web y HTTPS — Nginx Documentation: https://nginx.org/en/docs/  
