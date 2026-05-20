@@ -33,12 +33,12 @@ La topología segmenta la red corporativa en tres zonas (LAN, Servidores Interno
 
 ### Justificación por requerimiento
 
-- **R1:** pfSense con cuatro interfaces (WAN, LAN, SRV y DMZ) interconecta y aísla las zonas.
-- **R2:** Reglas de firewall que solo permiten SSH/RDP hacia servidores y bloquean explícitamente herramientas de acceso remoto no autorizadas.
-- **R3:** Squid + SquidGuard con blacklist de Toulouse para filtrado por categorías.
-- **R5:** Active Directory sobre DC01 (Windows Server 2022) con OUs, grupos y GPOs.
-- **R6:** Recurso SMB en FS01 con permisos NTFS restringidos al grupo Soporte_TI.
-- **R7:** Nginx sobre Ubuntu Server 24.04 en WEB01, accesible desde LAN vía DNS interno.
+ **R1:** pfSense con cuatro interfaces (WAN, LAN, SRV y DMZ) interconecta y aísla las zonas.
+ **R2:** Reglas de firewall que solo permiten SSH/RDP hacia servidores y bloquean explícitamente herramientas de acceso remoto no autorizadas.
+ **R3:** Squid + SquidGuard con blacklist de Toulouse para filtrado por categorías.
+ **R5:** Active Directory sobre DC01 (Windows Server 2022) con OUs, grupos y GPOs.
+ **R6:** Recurso SMB en FS01 con permisos NTFS restringidos al grupo Soporte_TI.
+ **R7:** Nginx sobre Ubuntu Server 24.04 en WEB01, accesible desde LAN vía DNS interno.
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/beb3550d-18e1-437d-a971-d3bdcaf0cfd6" width="700">
