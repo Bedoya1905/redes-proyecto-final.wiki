@@ -150,6 +150,33 @@ Verificaciones realizadas
 Resolución de nombres.
 Resolución inversa.
 Acceso mediante nombres de host.
+Beneficios de las Direcciones Privadas
+Conservación de IP públicas.
+Mayor seguridad.
+Organización de redes internas.
+Reducción de costos.
+Subneteo VLSM
+
+VLSM (Variable Length Subnet Mask) es una técnica de subneteo que permite utilizar diferentes máscaras de subred según la cantidad de hosts requeridos.
+
+Ventajas de VLSM
+Optimización de direcciones IP.
+Reducción de desperdicio.
+Mayor flexibilidad.
+Mejor organización de segmentos.
+NAT (Network Address Translation)
+
+NAT permite traducir direcciones IP privadas hacia una dirección pública.
+
+Funciones de NAT
+Conservación de direcciones públicas.
+Acceso a Internet.
+Ocultamiento de direcciones internas.
+Protección adicional.
+Tipos de NAT
+NAT estático.
+NAT dinámico.
+PAT (Port Address Translation).
 
 
 IMAGEN EVIDENCIA
@@ -197,6 +224,8 @@ Control de acceso por usuarios.
 8. Autenticación Centralizada
 Active Directory
 
+¿Qué es Active Directory?
+Active Directory es un servicio de directorio desarrollado por Microsoft que permite administrar usuarios, grupos, equipos y políticas dentro de un dominio.
 Se configuró un dominio Windows mediante Active Directory para centralizar la administración de usuarios y equipos.
 
 Funcionalidades implementadas
@@ -219,10 +248,64 @@ LDAP
 
 Como alternativa open source, LDAP permite centralizar autenticación y administración de directorios.
 
+Dominio Windows
+
+Un dominio es una estructura lógica que centraliza la autenticación y administración de equipos y usuarios.
+
+Beneficios del Dominio
+Administración centralizada.
+Mayor control.
+Aplicación de políticas.
+Seguridad unificada.
+
+9.Servicio Web HTTP y HTTPS
+HTTP
+
+HTTP es un protocolo utilizado para la transferencia de páginas web.
+
+La información viaja sin cifrado.
+
+HTTPS
+
+HTTPS es la versión segura de HTTP.
+
+Utiliza cifrado SSL/TLS para proteger la información transmitida.
+
+Beneficios de HTTPS
+Protección de datos.
+Cifrado de información.
+Integridad de comunicaciones.
+Mayor seguridad.
+Configuraciones Realizadas
+Certificados HTTPS.
+Redirección HTTP → HTTPS.
+Restricciones de acceso.
+Publicación del servicio.
+Verificaciones
+Acceso desde clientes.
+Validación de certificados.
+Disponibilidad del sitio web.
+Correcto cifrado de comunicaciones.
+
+10. LDAP
+
+LDAP (Lightweight Directory Access Protocol) es un protocolo utilizado para acceder y administrar servicios de directorio.
+
+Es considerado una alternativa open source a Active Directory.
+
+Funciones de LDAP
+Autenticación.
+Gestión de usuarios.
+Administración de directorios.
+Centralización de accesos.
+Ventajas de LDAP
+Código abierto.
+Compatibilidad multiplataforma.
+Flexibilidad.
+Integración con múltiples servicios.
 
 
-
-9. Virtualización
+11. Virtualización
 -Hipervisor
 
 Se utilizó un hipervisor para crear las máquinas virtuales necesarias para la infraestructura.
@@ -241,10 +324,44 @@ Permite comunicación únicamente entre máquinas virtuales.
 Bridged
 Permite que las máquinas virtuales se conecten directamente a la red física.
 
-10. Resultados de Configuración y Verificación
-11.Respuestas a las Preguntas Guía
+12. Redes Virtuales
+Red Interna
 
-12. Retos Presentados y Soluciones
+Permite comunicación únicamente entre máquinas virtuales.
+
+No existe acceso directo hacia la red física.
+
+Bridged
+
+Permite que las máquinas virtuales se conecten directamente a la red física.
+
+Cada máquina obtiene acceso como si fuera un equipo independiente.
+
+NAT Virtual
+
+Permite que las máquinas virtuales accedan a Internet utilizando la conexión del host.
+
+13. Seguridad Implementada
+Medidas de Seguridad Aplicadas
+Segmentación de redes.
+Uso de firewall.
+Restricción de puertos.
+Políticas de acceso.
+HTTPS.
+Autenticación centralizada.
+Filtrado web.
+Aplicación de GPOs.
+Objetivos de Seguridad
+Protección de información.
+Control de acceso.
+Prevención de ataques.
+Reducción de vulnerabilidades.
+Monitoreo de actividad.
+
+1. Resultados de Configuración y Verificación
+1.Respuestas a las Preguntas Guía
+
+1. Retos Presentados y Soluciones
 
 Reto                                            Solución Aplicada
 -Problemas de conectividad entre segmentos      -Verificación de rutas y reglas                                           
@@ -258,3 +375,4 @@ Reto                                            Solución Aplicada
 -Problemas de virtualización                    -Reconfiguración de adaptadores 
                                                 de red.
 
+1. Conclusiones
